@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "name": "Cairnfall",
+  "player": {"height":1.8, "radius":0.32, "step":0.35},
+  "levels": {"waterline":-1.6, "canal":-1.2, "market":2.4, "beacon":5.4},
+  "water":"waterline",
+  "floors": [
+    {"name":"Ferry Quay", "x":-16, "z":14, "X":16, "Z":20, "y":"canal"},
+    {"name":"Lock Road", "x":-4, "z":-15, "X":4, "Z":14, "y":"canal"},
+    {"name":"Ropewalk", "x":-17, "z":-4, "X":-4, "Z":6, "y":"market"},
+    {"name":"Kiln Square", "x":4, "z":-9, "X":16, "Z":6, "y":"market"},
+    {"name":"Copper Span", "type":"bridge", "x":-4, "z":-1.6, "X":4, "Z":1.6, "y":"market", "thickness":0.4},
+    {"name":"Salt Steps", "type":"stairs", "x":-11, "z":6, "X":-7, "Z":14, "y":"market", "axis":"z", "end":"canal"},
+    {"name":"Cart Ramp", "type":"ramp", "x":7, "z":6, "X":11, "Z":14, "y":"market", "axis":"z", "end":"canal"},
+    {"name":"Watch Steps", "type":"stairs", "x":-14, "z":-11, "X":-10, "Z":-4, "y":"beacon", "axis":"z", "end":"market"},
+    {"name":"Signal Hill", "x":-18, "z":-19, "X":-5, "Z":-11, "y":"beacon"}
+  ],
+  "solids": [
+    {"kind":"box", "name":"South parapet", "x":-3.4, "z":1.38, "X":3.4, "Z":1.6, "on":"Copper Span", "height":0.68},
+    {"kind":"box", "name":"North parapet", "x":-3.95, "z":-1.6, "X":3.95, "Z":-1.38, "on":"Copper Span", "height":0.68},
+    {"kind":"box", "name":"Watch wall", "x":-18, "z":-11.3, "X":-14, "Z":-11, "on":"Signal Hill", "height":0.82},
+    {"kind":"box", "name":"Eastern wall", "x":-10, "z":-11.3, "X":-5, "Z":-11, "on":"Signal Hill", "height":0.82},
+    {"kind":"tower", "name":"Fire Watch", "x":-16, "z":-18, "X":-12, "Z":-14, "on":"Signal Hill", "height":7.5},
+    {"kind":"house", "name":"Keeper's Hut", "x":-10, "z":-18, "X":-6, "Z":-15, "on":"Signal Hill", "height":3.1},
+    {"kind":"tree", "x":-8, "z":-13.4, "X":-6.2, "Z":-11.6, "on":"Signal Hill", "height":4.2},
+    {"kind":"house", "name":"Spinners", "x":-16.6, "z":0.8, "X":-12.8, "Z":5.1, "on":"Ropewalk", "height":4.3},
+    {"kind":"house", "name":"Dyeworks", "x":-9.2, "z":-3.9, "X":-5.3, "Z":-1.5, "on":"Ropewalk", "height":3.1},
+    {"kind":"tree", "x":-6.4, "z":3.4, "X":-4.4, "Z":5.4, "on":"Ropewalk", "height":4.3},
+    {"kind":"house", "name":"Glassworks", "x":6, "z":-8.5, "X":12, "Z":-4.2, "on":"Kiln Square", "height":5.3},
+    {"kind":"tower", "name":"Kiln", "x":12.5, "z":-7, "X":15.3, "Z":-4, "on":"Kiln Square", "height":6.3},
+    {"kind":"house", "name":"Potters", "x":12, "z":0, "X":15.8, "Z":5, "on":"Kiln Square", "height":3.8},
+    {"kind":"tree", "x":4.5, "z":3.7, "X":6, "Z":5.2, "on":"Kiln Square", "height":3.7},
+    {"kind":"house", "name":"Lock House", "x":-2, "z":-14.5, "X":3.6, "Z":-11, "on":"Lock Road", "height":3.8},
+    {"kind":"tree", "x":-3.7, "z":-8.2, "X":-2.2, "Z":-6.7, "on":"Lock Road", "height":3.1},
+    {"kind":"house", "name":"Fish Hall", "x":-15.8, "z":15, "X":-11.6, "Z":19.4, "on":"Ferry Quay", "height":3.3},
+    {"kind":"house", "name":"Ticket Booth", "x":12.5, "z":14.4, "X":15.6, "Z":17.8, "on":"Ferry Quay", "height":2.9}
+  ],
+  "lights": [
+    {"x":-3.75, "z":1.32, "on":"Copper Span", "height":2.1},
+    {"x":3.75, "z":1.32, "on":"Copper Span", "height":2.1},
+    {"x":-3, "z":-1, "on":"Lock Road", "height":2.1},
+    {"x":3, "z":-1, "on":"Lock Road", "height":2.1},
+    {"x":-13.7, "z":-11.4, "on":"Signal Hill", "height":2.2},
+    {"x":-10.7, "z":6.4, "on":"Salt Steps", "height":2.1},
+    {"x":10.6, "z":13, "on":"Cart Ramp", "height":2.1}
+  ],
+  "spots": [
+    ["Ferry landing",0,17,"Ferry Quay"],
+    ["Halfway up",-9,10,"Salt Steps"],
+    ["Watch fire",-12,-13,"Signal Hill"],
+    ["On the bridge",0,0,"Copper Span"],
+    ["Under the bridge",0,0,"Lock Road"],
+    ["Kiln yard",9,-2,"Kiln Square"]
+  ],
+  "returnTrips": true,
+  "routes": [
+    [[0,17,"Ferry Quay"],[-9,17,"Ferry Quay"],[-9,14,"Salt Steps"],[-9,10,"Salt Steps"],[-9,6,"Ropewalk"],[-9,0,"Ropewalk"],[-12,0,"Ropewalk"],[-12,-4,"Watch Steps"],[-12,-11,"Signal Hill"],[-12,-13,"Signal Hill"]],
+    [[-12,-13,"Signal Hill"],[-12,-11,"Watch Steps"],[-12,-4,"Ropewalk"],[-12,0,"Ropewalk"],[0,0,"Copper Span"],[9,0,"Kiln Square"],[9,-2,"Kiln Square"],[9,6,"Cart Ramp"],[9,14,"Ferry Quay"],[9,17,"Ferry Quay"],[0,17,"Ferry Quay"],[0,0,"Lock Road"],[0,-10,"Lock Road"]],
+    [[0,0,"Copper Span"],[0,4,"Lock Road",false]],
+    [[0,-10,"Lock Road"],[0,-12,"Lock Road",false]]
+  ]
+}

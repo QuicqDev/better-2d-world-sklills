@@ -1,0 +1,3 @@
+* text=auto
+# Preserve the prebuilt Three.js bundle, including its embedded GLSL sources.
+skills/hd2d-world-builder/templates/web/vendor/three.min.js -text -diff linguist-vendored
