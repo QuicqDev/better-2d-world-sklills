@@ -53,3 +53,17 @@ Use [Camera, seasons and party](exploration.md) for vegetation, lighting, depth 
 ## Hand off the work
 
 Deliver reusable models and materials, map coordinates, collision and route data. Record what each engine actually loaded and what you tested in play. Keep the blockout, geometry comparisons, editable detailed model, and in-game verification distinct. Put project-specific decisions in `HANDOFF.md`. Keep reusable, tested practices in the Skill.
+
+## Keep one spatial record across stages
+
+Reuse this small record in the existing project notes when a map crosses tools or teams. Include only fields that affect the current change.
+
+| Item | Example decision |
+| --- | --- |
+| Ground and height | Ground axes X/Z, height Y in metres, serialized points [x,z,y] |
+| Fixed anchors | Ferry landing, bridge center and the receiving doorway |
+| Actor and camera | Collision radius and height, foot pivot, follow angle, target aspect ratio |
+| Traversal | Outbound route, alternate return, required gate state and forbidden drop |
+| Evidence | Coordinate calculation, sampled route, captured view or observed play |
+
+Name the first broken assumption before revising geometry. A correct walk with a hidden turn points to staging or camera work. A reachable door that returns the actor to another floor points to the paired entrance.

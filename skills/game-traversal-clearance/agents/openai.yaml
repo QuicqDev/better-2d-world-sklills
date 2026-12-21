@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Traversal Clearance"
+  short_description: "Size turns, jumps and landings for players and parties"
+  default_prompt: "Use $game-traversal-clearance to diagnose a party snagging at a stair landing and estimate whether the nearby jump fits the existing controller."

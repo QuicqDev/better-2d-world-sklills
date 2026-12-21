@@ -28,3 +28,9 @@ Add measurements and inferred connections separately. Follow the [layout guide](
 > Isolate [landmark]. Keep [width, depth, height, entrance direction and asymmetry]. Draw front, side and rear orthographic elevations at one scale with aligned eaves and ground. Show how [unclear joint] connects in a separate detail. Omit people and vegetation.
 
 Use a top view when roof geometry matters. Check proportions against the approved footprint before modeling.
+
+## Commit to a spatial difference
+
+Before comparing artwork, write one route sentence for each option with a visible landmark, a choice and the height of the next crossing. A road that passes under the aqueduct and climbs behind the reservoir yields a different reveal from a road that follows the top of the aqueduct. Moving the same aqueduct to the other side of the image may leave the decision unchanged.
+
+When a landmark is visible but unreachable, show what divides the player from it. Keep the first usable approach in frame or place an unmistakable cue at the turn.

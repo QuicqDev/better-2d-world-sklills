@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Spatial Coordinates"
+  short_description: "Align tiles, sprites, world positions and pointer hits"
+  default_prompt: "Use $game-spatial-coordinates to diagnose why clicking a raised bridge sends the player to the street below."

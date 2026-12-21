@@ -25,3 +25,17 @@ node scripts/audit-art.mjs current.glb accepted/blockout.glb > art-review.json
 - **withoutBaseColorMap** lists nodes with no base color map. Inspect **details** for material names, primitive counts and texture slots. Vertex color and emissive materials can be deliberate.
 
 Use ordinary uncompressed static triangle GLBs. The comparison ignores node transforms and materials. Rebuilding topology can change a match. Check the actual view and [clearance](clearance.md) separately. Report changes, reuse, placeholders and untested areas by location, with source files and reproducible views.
+
+## Report the first failing position
+
+Use a reproducible sentence such as “Approaching the east landing from the lower road at [x,z,y], the near parapet hides the next stair until the player has passed the turn.” Include the camera and direction. Then identify what failed.
+
+| Observation | Inspect first |
+| --- | --- |
+| The player cannot move but the lane looks open | Footprint, rim support, overhead solids and invisible colliders |
+| The actor moves correctly but vanishes | Camera ray, draw order, alpha and occlusion groups |
+| A click selects the upper path while walking stays below | Pointer conversion, ray intersections and selected layer |
+| A route is physically open too early | Gate state, alternate entrances and save restoration |
+| The route works but the player misses the destination | First visible cue, foreground contrast and where the path branches |
+
+Give one local correction and the nearby behavior it must preserve. Keep predicted results separate from observed changes.

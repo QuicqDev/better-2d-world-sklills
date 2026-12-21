@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Terrain Design"
+  short_description: "Shape hills, shores and terraces around playable paths"
+  default_prompt: "Use $game-terrain-design to fit a cart road and a stair shortcut between a dock and a hillside inn while keeping the shore and exits fixed."

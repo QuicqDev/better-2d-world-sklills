@@ -26,3 +26,9 @@ In the offline preview, switch **Heights** on to color the low street blue, inte
 2. Check the smallest headroom across each overlap. The checker uses all four corners because each floor is planar. It subtracts upper slab thickness. Keep lower and upper points separate even if their X and Z match.
 3. Inspect a complete walk to every intended destination. Checkpoints resolve from their named surfaces, so compare the resulting heights to the design brief too. A valid spot can still be isolated. Only supplied paths are sampled. Obstacles on untested paths, sightlines and party movement require separate checks.
 4. For a quick regression, change Cairnfall's market to 3.0. The bridge, street buildings, lamp posts, stair ends and route points should move together. Change it to 0.8 and the check should fail with 1.6 m under the bridge. Restore the desired value and save the successful build separately.
+
+## Decide what moves with a level
+
+Before raising a district, separate attached objects from fixed constraints. In Cairnfall the two bridge lamps follow Copper Span, while the lamps beneath it follow Lock Road. Raising the market changes the grade of Salt Steps and Cart Ramp, and changes the Watch Steps approach to the fixed lookout.
+
+For each affected connection, record the old and new end heights and what remains fixed. If a grade becomes unsuitable, borrow horizontal distance from an adjacent lane or add a turning landing. Avoid shifting every surrounding level to compensate for one steep flight.

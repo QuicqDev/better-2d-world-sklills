@@ -47,3 +47,9 @@ Remove painted hardware already modeled in 3D. Apply each panel once with local 
 > Draw separate [plants or objects] for [region, season, viewing angle]. Vary the silhouette of each piece. Match the character’s pixel clusters and the ground’s shadow colors. Keep the crown, root or base visible with transparent padding. Omit baked ground shadows, outlines in white, backdrop, text and checkerboards.
 
 Check alpha against light and dark backgrounds, anchor the base and test movement. For a compact harbor atlas, try four equal opaque cells containing slate, boards, a door and a shop interior. Check actual crop lines before splitting. Repeat-test the two surfaces and use the other panels once. Keep transparent objects separate. For a failed cell, preserve its palette and orientation and request only that replacement. See [materials](materials.md) and [review](review.md).
+
+## Anchor sprites to the right layer
+
+Save a foot or trunk contact point in the untrimmed frame before packing. Subtract the crop origin from that point for each trimmed frame. For example, a foot at (32,58) with a crop starting at (6,10) needs an in-frame anchor of (26,48). A centered pivot moves when the transparent border changes.
+
+Sort a walker's feet against objects on the relevant floor. At a bridge, separate the lower road, deck and rail faces so a character can pass behind the deck below and in front of the far rail above. A single screen-Y ordering cannot resolve both paths.

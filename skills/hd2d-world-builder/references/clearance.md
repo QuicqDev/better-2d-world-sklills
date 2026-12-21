@@ -35,3 +35,9 @@ Find the longest straight edges and sharpest corners in the gameplay view, espec
 - Preserve structural lines and railing spacing. Give the snow depth. Let it project outward, fold down, and taper toward the path. Shape a few large drifts and add smaller gaps and shadows underneath. Wrap the snow around outside corners and leave room for buildup in inside corners.
 - Hand-place rocks supported by the wall, clusters of icicles at drip points, and twigs in the gaps. Leave some masonry visible. Use a separate random seed so changes stay local.
 - Group the added meshes separately. Starting about one character radius from the edge, sample several rows of previously walkable positions. Check for new geometry between ankle and head height and for overhangs above the lower path. Repeat the route with stairs, bridge approaches, and the last party member in view. Compare day and night from matching angles for overlaps or floating stones.
+
+## Check a turn as a moving shape
+
+At a switchback, mark the approach, the deepest part of the landing and the outgoing lane. Draw the actor radius around the whole path. A lamp just beyond the last riser can block the turn even if both flights are wide enough. Move the post to the outside of the bend before increasing the entire stair width.
+
+When a follower clips a corner, record the leader and follower positions on the same frame. If the leader clears the bend but the follower takes a straight chord across it, repair the trail interpolation. If both fail at the same position, inspect the landing and collision shapes first.

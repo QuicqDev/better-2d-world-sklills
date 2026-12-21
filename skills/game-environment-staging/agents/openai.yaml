@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Environment Staging"
+  short_description: "Place landmarks, props and wear around playable routes"
+  default_prompt: "Use $game-environment-staging to make the approach to my hillside market feel inhabited while preserving paths, landings and views."

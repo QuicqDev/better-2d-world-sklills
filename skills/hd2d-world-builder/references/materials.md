@@ -17,3 +17,9 @@ After the blockout passes, use a neutral material to judge silhouettes, massing,
 4. Save matching before and after views of the street and a close-up of the windows. Walk the route to catch sliding textures, flickering highlights, or distortion. Prioritize repeated pieces visible together in one shot.
 
 When switching engines, check highlights on pale surfaces. Compare snow, window frames, and steps. Tune ambient, key, and local lights independently for each engine. Look at close views for hard rectangular edges and low-resolution seams that disappear in an overview.
+
+## Let wear follow movement
+
+Mark the actual sweep of carts and walkers through each bend before laying down wear. Cart tracks widen at the outside of a turn. Foot traffic can cut the inside only where a person can stand. Stop each mark at the correct threshold and resume it on the connected surface.
+
+At an overpass, project wear onto its intended mesh or layer. A downward projection across the whole district can stamp the bridge planks onto the road below. Compare the two surfaces independently and preserve a readable edge at the top of each flight.

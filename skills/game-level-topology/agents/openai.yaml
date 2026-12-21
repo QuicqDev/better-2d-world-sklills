@@ -1,0 +1,4 @@
+interface:
+  display_name: "Level Topology"
+  short_description: "Plan route loops, locks, shortcuts and recovery paths"
+  default_prompt: "Use $game-level-topology to trace both approaches to the tower, find ways around the key gate and preserve a shortcut home."

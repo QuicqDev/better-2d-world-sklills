@@ -5,3 +5,9 @@
 3. **Allow several walkable heights at one position.** Give the bridge deck and the street beneath it separate heights and entrances. Use the previous foot height to select a surface the character can reach continuously. Stairs can use visible treads over a smooth collision ramp. At a join, prefer the ramp to the ground below. Check multiple points around the character and move in small increments to avoid slipping through walls.
 4. **Handle occlusion by part.** Separate the building roof, bridge roof, deck, and arch where needed. Test sightlines from the camera to both head and feet. If fading is appropriate, fade just the obstructing piece and keep the supporting surface visible. Test entry, exit, and the reverse direction.
 5. **Save paths and expected elevations.** Walk to the destination and back, pass over and under the same bridge, stop at dead ends, follow edges, and try to walk through a building. Compare runs at different frame intervals. Teleporting can check a location, but the full journey tests connectivity. Repeat after art changes and compare the overview with the gameplay view.
+
+## Reconcile two drawings
+
+Register both views to the same origin and one known length. Use a third landmark away from the alignment line to catch a mirror, skew or scale error. On a perspective sketch, calibrate against references on the same ground plane. A distant door and a near door of identical world height can occupy very different pixel heights.
+
+At each crossing draw a short section perpendicular to the lane. Mark foot level, usable headroom, the underside of the deck and the deck surface. Keep the entrance to each level visible in its own plan. Record a hidden stair as a hypothesis until its run fits the available ground.

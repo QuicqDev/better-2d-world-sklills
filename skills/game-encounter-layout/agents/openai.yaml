@@ -1,0 +1,4 @@
+interface:
+  display_name: "Encounter Layout"
+  short_description: "Place cover, firing lanes, warnings and escape routes"
+  default_prompt: "Use $game-encounter-layout to redesign the bridge ambush so players can read the warning and reach cover from either approach."

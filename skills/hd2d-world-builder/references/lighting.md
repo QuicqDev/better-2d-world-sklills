@@ -33,3 +33,9 @@ func _process(delta):
 Call focus after the camera follows the party. Supply world-space foot positions with the leader first, character height, overview status and elapsed time. Use one position for solo play and zero elapsed time after a warp. The focus range expands immediately and contracts smoothly. Set depth_enabled independently of the chosen look. Compatibility rendering disables depth of field.
 
 For a custom look, copy a LOOKS entry and adjust ambient color and energy, sun color and energy, fog color, lamp color, lamp multiplier and fog density in order. Select the new name with set_look. The number keys select the seven built-ins. Recheck highlights and party focus in [the actual game](review.md).
+
+## Use light to explain the next step
+
+Stand one turn before the junction and identify the next walkable opening in neutral light. Switch to the intended look without moving the camera. If the brightest patch now points into a closed recess, move the light or shorten its reach. A warm window can stay inviting without outshining the actual exit.
+
+On stacked roads, inspect the underside as well as the deck. Keep a visible contact shadow under the actor and a separate value change at the edge. A glow centered on the bridge can flatten both layers into the same bright strip.

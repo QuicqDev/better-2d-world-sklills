@@ -1,11 +1,28 @@
 ---
 name: hd2d-world-builder
-description: Design, build, or repair original HD-2D game maps with walkable elevations, slopes, stairs, layered bridges, and grounded props. Use for level layouts, editable 3D blockouts, Godot integration, pixel-art environments, and route or clearance checks.
+description: Design, build, or repair original HD-2D game maps with walkable elevations, slopes, stairs, layered bridges, and grounded props. Use for editable map plans, offline 3D blockouts, GLB export, Godot previews and checks on authored routes.
 ---
 
 # HD-2D World Builder
 
 Start at the requested stage. Read the project's current map, movement settings, camera, and any accepted layouts first. Keep approved landmarks and exits fixed unless the brief changes them. Use only the references needed for the task. If the user asks for prompts or a plan, stop at that deliverable. For a build, create editable files in the target project and run the relevant checks.
+
+## Choose the scope
+
+For a map build, keep a single editable source of truth for named floors, heights and paths. For a narrow issue, work directly on the affected layer. If installed, these specialist skills can help with decisions the blockout cannot make on its own.
+
+| Decision | Optional skill |
+| --- | --- |
+| Who can reach which room before a gate opens? | `$game-level-topology` |
+| Where should the land rise, flatten or meet water? | `$game-terrain-design` |
+| Will an actor, party or vehicle fit the maneuver? | `$game-traversal-clearance` |
+| Which tile, layer or world position does a point represent? | `$game-spatial-coordinates` |
+| What hides the player or a critical cue? | `$game-camera-readability` |
+| Can the player respond to a threat in time? | `$game-encounter-layout` |
+| What belongs along this route and what stays clear? | `$game-environment-staging` |
+| Where and how does the party arrive in another scene? | `$game-world-seams` |
+
+Use only the guidance needed for the brief. Preserve layer IDs when passing work between stages. The preview models walking on rectangular surfaces. Keep game-specific locks, jumps, attacks, streaming and NPC logic in the target project.
 
 ## Design the climb
 

@@ -34,3 +34,9 @@ Use metres. X points right, Z points south and Y points up. Point arrays use **[
 Sloping stairs render as steps with smooth movement. Ramps render with a continuous surface. Freestanding land, ramps and stairs extend down to a common base. Use explicit `thickness` for a suspended slab. Make sure the space below is a real walkable floor if you want an underpass.
 
 Preserve both approved numeric files for [model checks](guide.md). Sampling covers the supplied paths and spots. Test nearby edges in play as well.
+
+## Translate a design into walk data
+
+Use floor names for the surfaces a character can stand on. A roof, sign or visual tile only needs a floor if it is meant to carry the player. For a winding road, split the path at changes of direction and give each bend a supported landing. Drawing a diagonal route through a pair of rectangles can cut across a missing corner.
+
+When adapting a tile map, record the ground origin and metres per tile. Convert each footprint from its outer bounds. A three-tile strip starting at column 4 with 0.5 m tiles and zero origin spans x = 2 to X = 3.5. The first tile center is at 2.25 m. Using centers for both boundaries would shrink the strip by one tile.

@@ -1,4 +1,4 @@
 interface:
   display_name: "HD-2D World Builder"
-  short_description: "Build walkable terraced worlds and verify elevation changes"
+  short_description: "Generate layered HD-2D blockouts and check walking routes"
   default_prompt: "Use $hd2d-world-builder to build a hillside market with a walkable bridge, a lower street, and a tested return route."

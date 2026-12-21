@@ -74,3 +74,9 @@ Load and select a valid `AtlasTexture` animation first. Set the returned materia
 3. Prepare several short sounds per material, avoid immediate repeats, and tune stride, volume, and pitch for walking and running. Start with the leader, then add quieter followers one by one. Record the full group crossing from the loudest surface to a quiet one and stopping. Check the melody, footfall timing, and whether movement continues during dialogue.
 4. Back up scene entry points and music before replacing a level. Rehearse in a copy. Keep location IDs and interaction keys. Verify spawn points, return positions, facing, and trigger radii. Test immediate re-entry, running through an exit, walking back, and restoring formation after battle. Walk from the entrance to the goal so a railing at spawn can’t escape detection.
 5. After an automated run, stop movement and audio. Give the audio thread time to release playback instances before quitting. Record forced exits and normal window closes separately.
+
+## Arrive from the other direction
+
+At a doorway or region boundary, record where the leader stands, which way the exit faces, the receiving floor and where the last follower can fit. Place the arrival beyond the return trigger. Keep the player's lateral position relative to an identifiable side of the road, especially when the two scene origins face opposite ways.
+
+For a gate beneath a viaduct, resolve arrival from the receiving road's identity. Choosing the highest surface at the entrance can strand the party on the viaduct. If the view changes abruptly, isolate the camera reset from the player transfer.

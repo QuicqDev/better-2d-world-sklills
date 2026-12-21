@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game World Seams"
+  short_description: "Connect regions and preserve position across entrances"
+  default_prompt: "Use $game-world-seams to align a hillside gate with the next region and preserve the return path."

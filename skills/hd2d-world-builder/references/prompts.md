@@ -1,4 +1,4 @@
-# Six prompts for a playable map
+# Six build prompts and spatial repairs
 
 Start at the stage you need. Replace the brackets and attach the latest approved files. Tell the assistant which parts are fixed and which image tools and budget it may use.
 
@@ -35,3 +35,15 @@ See [modeling](modeling.md) and [pixel art](pixel-art.md).
 > Keep the gameplay camera fixed. Compare neutral lighting, the intended lighting and depth of field separately. Follow the party out and back. If the scene looks too smooth or repetitive, isolate the first stage where that happens. Fix it, recapture and deliver the source files, runnable build, test results and remaining gaps.
 
 See [lighting](lighting.md) and [visual review](review.md).
+
+## Spatial repair prompts
+
+Choose the one that matches the symptom. Replace the names and measurements with the project's own values.
+
+> At [junction], preserve the entrance, the tower and the camera. Explain where the route first becomes ambiguous from each direction. Propose one change to the silhouette or approach before adding signs.
+
+> Move [upper district] by [height]. Keep [lower street] fixed. List the affected landings, roofs and attached props. Show which underpass loses the most headroom and give the revised run of each approach.
+
+> A follower drops onto [lower road] while the leader crosses [bridge]. Trace floor selection and path history around the turn. Separate a world-position error from a sprite sorting error.
+
+> The player can see [exit] before obtaining [key]. Trace the shortest legal route, a plausible bypass and the return after opening the shortcut. Include the state after a checkpoint reload.

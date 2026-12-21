@@ -3,3 +3,9 @@
 .godot/
 __pycache__/
 *.pyc
+
+# Local map previews, spatial diagnostics and editor imports
+/previews/
+/spatial-reports/
+*.blend[0-9]
+*.glb.import

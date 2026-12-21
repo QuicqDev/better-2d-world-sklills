@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Camera Readability"
+  short_description: "Fix occlusion, sprite depth and gameplay sightlines"
+  default_prompt: "Use $game-camera-readability to diagnose why my party disappears near a bridge and keep the correct deck visible on each route."

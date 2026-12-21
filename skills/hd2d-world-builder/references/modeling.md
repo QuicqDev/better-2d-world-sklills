@@ -24,3 +24,9 @@ Hide the signs and colors. If adjacent buildings still look interchangeable, cha
 > Inspect both sides of [crossing]. Seat deck boards on beams, join the ramp to the landing and close visible gaps below. Thicken tunnel mouths. Keep constructed lines straight where they carry weight. Break up exposed boundaries with uneven clusters of roots, stone, salt or snow that fit the site. Check the lower route and the player’s feet.
 
 Put moving parts on their own pivots. Keep bearings fixed and test a full cycle in the engine. Compare the approved blockout and clay view without textures or heavy post-processing. Report reused and unfinished areas. Continue with [clearance](clearance.md), [pixel art](pixel-art.md) and [review](review.md).
+
+## Fit a replacement to its site
+
+Store the footprint, entrance point, facing and supporting floor with each building. Align the sill to the path first and then compare the building corners to the ground. On a cross-slope, use a stepped foundation or a retaining wall at the downhill end. Scaling a whole building vertically to bury a gap also changes door height and the skyline.
+
+Reserve the swept area of the opening door and the queue or unloading space outside it. A shopfront that looks convincing from across the road can consume the lane when its awning and sign are added.

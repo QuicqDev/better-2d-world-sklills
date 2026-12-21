@@ -1,3 +1,10 @@
 * text=auto
+# Keep agent instructions and map coordinates consistent across platforms.
+*.md text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.glb binary
+*.png binary
+*.jpg binary
 # Preserve the prebuilt Three.js bundle, including its embedded GLSL sources.
 skills/hd2d-world-builder/templates/web/vendor/three.min.js -text -diff linguist-vendored

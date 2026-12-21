@@ -32,3 +32,9 @@ For each pair of vertically adjacent surfaces, subtract the upper slab thickness
 `floorsVisited` counts surfaces touched by the centers of successful movement samples. A spot or an expected block alone does not count. For each name in `untestedFloors`, add a walk through it or explain why it is intentionally unreachable. Full floor coverage still allows isolated routes. Trace at least one path from spawn that reaches each branch junction. Check that a route's independent start can be reached without warping.
 
 Use `returnTrips` for reverse traversal. Write a separate path for a different journey home. In the preview, **Tour** cycles through the open routes. **Go to** helps compare the three heights directly.
+
+## Separate geography from progression
+
+For a gated district, record the opening condition on the connection. Keep the underlying floor and height stable across quest states. For example, a west gate opened from the garden side can shorten the return journey. Trace what happens if the player drops down before touching the gate, then reloads at the last checkpoint.
+
+Use separate open and closed collision snapshots when both states need a geometric check. A successful walk in the open snapshot says nothing about whether the key or lever is obtainable. Keep the state transition in the game logic.
