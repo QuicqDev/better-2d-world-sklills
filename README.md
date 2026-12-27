@@ -1,6 +1,6 @@
 # Better 2D World Skills
 
-Nine English skills for agents working on 2D, isometric and HD-2D game worlds. Start with the spatial decision you need to make. Each folder works independently. The HD-2D builder includes the runnable map generator. The eight specialist skills provide design procedures, calculations and worked examples for use with your own game.
+Ten English skills for agents working on 2D, isometric and HD-2D game worlds. Each folder works independently. The HD-2D builder includes a runnable map generator. The nine specialist skills provide design procedures, calculations, modeling prompts and worked examples for your own game.
 
 ## Choose a skill
 
@@ -14,6 +14,7 @@ Nine English skills for agents working on 2D, isometric and HD-2D game worlds. S
 | A roof hides a turn or sprites sort incorrectly | [Camera Readability](skills/game-camera-readability/SKILL.md) | Occluder diagnosis and camera or sorting changes |
 | Players cannot reach cover before an attack lands | [Encounter Layout](skills/game-encounter-layout/SKILL.md) | Sightlines, threat timing and escape space |
 | A path feels empty or every district looks alike | [Environment Staging](skills/game-environment-staging/SKILL.md) | Landmarks, activity, wear and clear approach lanes |
+| Buildings look flat, props float or distant models pop in | [Game Model Detail](skills/game-model-detail/SKILL.md) | [14 modeling prompts](skills/game-model-detail/README.md) and in-game comparison checks |
 | A region transition flips the player or breaks the party | [World Seams](skills/game-world-seams/SKILL.md) | Paired entrances, elevation, facing and arrival logic |
 
 ## Use with an agent
@@ -68,6 +69,8 @@ godot --headless --audio-driver Dummy --path builds/simple --script "$PWD/tests/
 ```
 
 ## Further reading
+
+[Game Model Detail](skills/game-model-detail/README.md) translates [starwakelabs-sketch/game-model-detail](https://github.com/starwakelabs-sketch/game-model-detail/tree/bb7b777a93132b1c386cbc18ee8e62c457323e15) into English. The upstream snapshot declares no license. Confirm redistribution rights for this skill separately before publishing.
 
 Use the [workflow](skills/hd2d-world-builder/references/guide.md) to find instructions for concept sketches, layout, modeling, materials, pixel art, party movement and review. The [lighting guide](skills/hd2d-world-builder/references/lighting.md) describes the seven Godot presets shown in the [upstream lighting captures](docs/images/light).
 

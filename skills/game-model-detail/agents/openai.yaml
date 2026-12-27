@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Model Detail"
+  short_description: "Refine building depth, prop construction and surface detail"
+  default_prompt: "Use $game-model-detail to identify the least convincing part of my game scene. Write a modeling prompt to fix it and explain how to check the result."
